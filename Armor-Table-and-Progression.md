@@ -15,7 +15,7 @@
 |  Cobalt | 36 | 2 | 20 | 0 |
 |  Plladium | 36 | 4 | 24 | 0 |
 |  Orichalcum | 36 | 6 | 28 | 0 |
-|  Mythril | 36 | 8 | 0 | 32 |
+|  Mythril | 36 | 8 | 32 | 0 |
 |  Adamantite | 36 | 10 | 36 | 1 |
 |  Titanium | 36 | 12 | 40 | 1 |
 |  Chloropyte | 40 | 16 | 44 | 2 |
